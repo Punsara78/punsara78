@@ -1,4 +1,13 @@
-## Hi there 👋
+## <h1 align="center">Hi 👋, I'm punsara dineth</h1>
+<h3 align="center">A passionate frontend developer from sri lanka</h3>
+
+<h3 align="left">Connect with me:</h3>
+<p align="left">
+</p>
+
+<h3 align="left">Languages and Tools:</h3>
+<p align="left"> <a href="https://offeescript.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/coffeescript/coffeescript-original-wordmark.svg" alt="coffeescript" width="40" height="40"/> </a> <a href="https://elixir-lang.org" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/elixir-lang/elixir-lang-icon.svg" alt="elixir" width="40" height="40"/> </a> </p>
+
 
 <!--
 **Punsara78/punsara78** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
